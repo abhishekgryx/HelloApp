@@ -6,11 +6,13 @@ public class HelloApp {
         }
 
         StringBuilder names = new StringBuilder();
-        for (int i = 0; i < args.length; i++) {
-            names.append(args[i]);
-            if (i < args.length - 1) {
+        int idx = 0;
+        for (String name : args) {
+            names.append(name);
+            if (idx < args.length - 1) {
                 names.append(", ");
             }
+            idx++;
         }
         System.out.println("Hello, " + names + "!");
     }
