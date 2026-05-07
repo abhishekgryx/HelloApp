@@ -5,11 +5,7 @@ public class HelloApp {
             return;
         }
 
-        String built = "";
-        for (String name : args) {
-            built = built + name + ", ";
-        }
-        String names = built.substring(0, built.length() - 2);
+        String names = String.join(", ", args);
         System.out.println("Hello, " + names + "!");
     }
 }
