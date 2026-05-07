@@ -5,15 +5,11 @@ public class HelloApp {
             return;
         }
 
-        StringBuilder names = new StringBuilder();
-        int idx = 0;
+        String built = "";
         for (String name : args) {
-            names.append(name);
-            if (idx < args.length - 1) {
-                names.append(", ");
-            }
-            idx++;
+            built = built + name + ", ";
         }
+        String names = built.substring(0, built.length() - 2);
         System.out.println("Hello, " + names + "!");
     }
 }
